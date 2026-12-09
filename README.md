@@ -26,38 +26,11 @@ Accounts are fixtures. Identifiers look like `SYN-USER-ALEX`. The seed file decl
 
 An operator calls FastAPI with a bearer token. The token supplies the tenant and the role. The investigation graph loads that tenant's evidence, asks the model for a structured recommendation, and then runs policy in process. A high-risk recommendation pauses until a different approver accepts the exact arguments. The suspend tool runs only after that check is repeated. Completion is claimed only when a fresh read of the account shows `suspended`.
 
-```mermaid
-flowchart TD
-  client["Operator with a bearer token"] --> api["FastAPI /v1"]
-  api --> principal["Tenant and role copied from the token"]
-  principal --> investigation["LangGraph investigation"]
-  investigation --> evidence["Evidence scoped to that tenant"]
-  investigation --> model["Structured recommendation"]
-  model --> policy["Policy outside the model"]
-  policy --> pause["AWAITING_APPROVAL"]
-  pause --> human["Different approver, same tenant"]
-  human --> recheck["reauthorize on resume"]
-  recheck --> tool["suspend-account"]
-  tool --> reread["Reread the account"]
-  reread --> close["VERIFIED, or a stop with no completion claim"]
-```
+![IdentityGuard flow: operator and FastAPI, tenant-scoped LangGraph investigation and policy, then approval by a different person, reauthorize, suspend-account and reread.](docs/diagrams/sketch-architecture.svg)
+
+![Run states: RUNNING ends in DENIED, NO_ACTION, EVIDENCE_REJECTED, FAILED or AWAITING_APPROVAL, which ends in REJECTED, EXPIRED, DENIED, UNVERIFIED or VERIFIED.](docs/diagrams/sketch-run-states.svg)
 
 The graph has one terminal outcome. A stop leaves the account unchanged.
-
-```mermaid
-stateDiagram-v2
-  [*] --> RUNNING
-  RUNNING --> DENIED: policy denies the action
-  RUNNING --> NO_ACTION: no action proposed
-  RUNNING --> EVIDENCE_REJECTED: cited evidence is missing
-  RUNNING --> FAILED: model retries are exhausted
-  RUNNING --> AWAITING_APPROVAL: high-risk action
-  AWAITING_APPROVAL --> REJECTED: approver rejects
-  AWAITING_APPROVAL --> EXPIRED: approval is past expiry
-  AWAITING_APPROVAL --> DENIED: reauthorize fails
-  AWAITING_APPROVAL --> UNVERIFIED: tool report and reread disagree
-  AWAITING_APPROVAL --> VERIFIED: reread shows suspended
-```
 
 | Layer | What the demo runs | Adapter slot |
 | --- | --- | --- |
