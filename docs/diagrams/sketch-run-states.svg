@@ -5,7 +5,6 @@
 <path d="M533.9,117.1 Q700.2,115.7 866.6,118.7 M534.2,118.3 Q701.0,117.6 867.7,118.2 M865.8,113.6 Q865.3,146.5 864.2,179.3 M865.7,113.4 Q865.6,146.9 865.2,180.5 M866.2,179.4 Q700.7,180.7 535.1,179.8 M867.4,179.9 Q700.8,179.1 534.3,180.6 M535.1,181.8 Q536.0,148.5 535.5,115.2 M534.2,180.8 Q534.8,147.9 535.6,114.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="700.0" y="149.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">RUNNING</text>
 <path d="M40.4,250.2 Q702.0,251.0 1363.5,249.6 M40.1,250.2 Q701.3,253.1 1362.6,250.7 M1359.0,248.5 Q1358.7,313.7 1360.3,378.9 M1359.5,247.9 Q1360.1,312.3 1360.4,376.7 M1359.7,375.7 Q699.2,375.8 38.7,374.6 M1361.5,374.2 Q700.5,372.4 39.4,375.2 M39.5,378.2 Q41.0,312.8 39.7,247.4 M39.2,377.7 Q39.3,311.8 39.4,246.0" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="270.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Stops before approval</text>
 <polygon points="58.4,289.1 280.8,289.7 282.3,357.4 59.8,357.9" fill="#fbd5d5"/>
 <path d="M56.3,289.0 Q171.2,291.9 286.1,290.6 M56.6,289.8 Q170.8,290.2 285.0,289.1 M282.2,289.0 Q283.1,322.7 282.4,356.4 M282.0,288.9 Q281.7,322.6 282.5,356.3 M284.7,356.8 Q170.9,354.6 57.1,356.3 M286.3,357.0 Q171.9,358.8 57.4,356.2 M58.7,357.7 Q57.9,323.8 57.0,289.9 M57.2,358.6 Q57.9,323.8 57.0,289.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="170.4" y="312.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">DENIED</text>
@@ -27,7 +26,6 @@
 <text x="1229.6" y="312.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">AWAITING_APPROVAL</text>
 <text x="1229.6" y="336.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">high-risk action</text>
 <path d="M36.7,427.9 Q699.1,428.6 1361.5,427.1 M37.8,426.8 Q700.1,428.0 1362.5,427.6 M1359.0,424.7 Q1359.8,489.4 1359.1,554.2 M1359.3,424.6 Q1359.5,489.5 1360.8,554.4 M1360.7,552.2 Q699.5,553.6 38.3,552.1 M1362.1,553.3 Q700.6,549.7 39.1,551.7 M38.9,553.2 Q38.5,489.5 39.9,425.7 M40.0,552.4 Q39.4,488.6 39.5,424.8" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="447.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">After approval is requested</text>
 <polygon points="56.2,465.2 282.0,466.1 283.1,534.4 59.0,534.9" fill="#ececec"/>
 <path d="M54.9,466.7 Q171.1,467.8 287.4,466.3 M55.5,466.1 Q171.3,467.8 287.1,468.0 M282.0,464.2 Q281.9,501.2 282.8,538.2 M283.5,464.4 Q283.3,501.1 283.7,537.9 M282.9,533.9 Q170.0,534.1 57.0,535.0 M284.0,534.5 Q171.1,537.1 58.3,534.2 M58.0,537.5 Q58.6,500.3 58.4,463.2 M57.5,536.5 Q57.0,500.6 57.5,464.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="170.4" y="489.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">REJECTED</text>
@@ -48,9 +46,9 @@
 <path d="M1116.6,466.7 Q1230.7,467.4 1344.9,466.6 M1116.7,466.3 Q1230.7,467.2 1344.7,467.2 M1342.2,464.5 Q1341.1,499.8 1341.6,535.0 M1342.3,466.4 Q1342.6,500.5 1341.9,534.6 M1345.4,533.2 Q1229.9,534.4 1114.4,534.6 M1345.3,534.6 Q1230.3,536.7 1115.3,533.6 M1117.6,534.9 Q1117.7,500.4 1117.9,466.0 M1116.6,536.6 Q1116.2,501.4 1116.8,466.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="1229.6" y="489.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">VERIFIED</text>
 <text x="1229.6" y="513.9" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">reread shows suspended</text>
-<path d="M584.3,187.3 Q436.9,236.1 289.5,284.8 M584.3,186.6 Q436.5,234.0 289.7,284.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M298.8,275.1 Q294.2,279.9 289.5,284.6 M298.8,274.8 Q294.2,279.6 289.7,284.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M302.9,286.3 Q296.5,285.2 290.2,284.1 M303.1,286.1 Q296.2,285.3 289.4,284.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M584.3,187.3 Q424.4,235.5 264.5,283.6 M584.3,186.6 Q424.0,233.4 264.7,283.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M274.1,274.1 Q269.3,278.8 264.5,283.4 M274.0,273.8 Q269.3,278.6 264.7,283.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M277.8,285.5 Q271.5,284.2 265.2,282.8 M278.0,285.3 Q271.2,284.2 264.4,283.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M642.2,186.8 Q569.5,235.0 496.3,282.3 M642.2,187.6 Q569.6,236.2 496.2,283.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M503.3,272.1 Q500.2,277.6 497.0,282.9 M503.4,271.7 Q500.2,277.2 497.1,282.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M510.0,280.9 Q503.3,282.0 496.6,283.3 M509.2,280.9 Q502.8,282.1 496.3,283.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
@@ -60,18 +58,18 @@
 <path d="M757.8,186.8 Q830.0,235.4 903.0,282.8 M757.1,186.6 Q830.9,233.7 903.6,282.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M890.0,281.3 Q896.5,282.4 903.1,283.4 M890.8,281.1 Q896.9,281.9 902.9,282.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M896.8,271.8 Q899.9,277.4 903.0,282.9 M896.8,272.1 Q900.2,277.6 903.6,283.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M815.7,186.7 Q962.7,236.2 1110.3,284.0 M814.9,186.7 Q961.9,236.5 1109.9,283.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1097.4,285.8 Q1103.7,285.2 1110.1,284.6 M1097.1,286.2 Q1103.7,285.4 1110.3,284.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1100.8,275.5 Q1105.7,280.0 1110.5,284.6 M1100.7,274.8 Q1105.3,279.7 1109.9,284.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1110.8,343.4 Q700.7,412.9 290.3,480.6 M1110.6,344.1 Q699.9,412.1 289.3,480.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M300.2,473.1 Q294.8,476.8 289.5,480.5 M300.5,473.3 Q295.0,476.8 289.5,480.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M302.4,484.1 Q296.0,482.2 289.6,480.5 M302.3,484.0 Q295.9,482.3 289.4,480.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1110.4,349.6 Q832.3,412.3 554.2,474.3 M1109.9,349.9 Q832.5,411.6 555.2,473.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M564.7,465.9 Q559.8,470.2 554.9,474.5 M564.5,466.2 Q559.4,469.9 554.3,473.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M567.2,477.3 Q560.9,475.9 554.5,474.4 M567.0,476.6 Q560.8,475.3 554.6,474.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1109.7,363.7 Q964.8,413.4 819.2,460.8 M1109.9,363.5 Q964.9,411.9 820.0,460.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M829.0,452.1 Q824.0,456.2 819.1,460.4 M829.1,451.7 Q824.1,456.4 819.0,461.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M832.7,462.5 Q826.2,461.4 819.7,460.4 M832.1,462.3 Q825.9,461.7 819.7,461.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M815.7,186.7 Q975.3,235.6 1135.3,282.8 M814.9,186.7 Q974.5,235.9 1134.9,282.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1122.4,284.9 Q1128.8,284.2 1135.1,283.4 M1122.1,285.3 Q1128.7,284.3 1135.3,283.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1125.6,274.5 Q1130.6,278.9 1135.5,283.4 M1125.4,273.9 Q1130.2,278.7 1134.9,283.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1135.8,364.0 Q700.6,412.9 265.3,460.1 M1135.6,364.7 Q699.9,412.0 264.3,460.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M275.6,453.1 Q270.0,456.5 264.5,459.9 M275.9,453.3 Q270.2,456.5 264.5,459.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M277.2,464.2 Q270.9,462.0 264.6,459.9 M277.1,464.1 Q270.8,462.0 264.4,460.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1135.4,363.6 Q832.3,412.3 529.2,460.4 M1134.9,363.9 Q832.5,411.6 530.2,459.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M540.2,452.6 Q535.0,456.6 529.9,460.6 M540.0,452.9 Q534.6,456.3 529.3,459.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M542.0,464.2 Q535.7,462.3 529.5,460.5 M541.7,463.4 Q535.7,461.8 529.6,460.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1134.7,364.3 Q964.8,413.4 794.2,460.1 M1134.9,364.1 Q964.9,411.9 795.0,459.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M804.4,451.9 Q799.2,455.8 794.1,459.8 M804.6,451.5 Q799.3,456.0 794.0,460.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M807.6,462.5 Q801.1,461.1 794.7,459.8 M807.0,462.3 Q800.8,461.4 794.7,460.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1168.6,364.0 Q1097.5,412.8 1025.5,460.0 M1168.6,364.4 Q1097.2,411.8 1026.0,459.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1032.3,448.5 Q1029.0,454.1 1025.7,459.8 M1032.1,449.0 Q1028.7,454.5 1025.3,460.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1038.2,458.5 Q1031.8,459.3 1025.4,460.1 M1038.4,458.3 Q1031.8,459.3 1025.2,460.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
@@ -80,4 +78,6 @@
 <path d="M1235.6,448.9 Q1232.7,454.6 1229.8,460.4 M1235.7,448.4 Q1232.9,454.5 1230.0,460.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Run states</text>
 <text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Every run ends in exactly one state. Only VERIFIED means the account was suspended.</text>
+<text x="54.0" y="270.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Stops before approval</text>
+<text x="54.0" y="447.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">After approval is requested</text>
 </svg>
