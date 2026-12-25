@@ -1,6 +1,6 @@
 """Approval, expiry, and crash resume."""
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from identityguard.harness.recovery import Clock, open_service
 from identityguard.principals import authenticate
@@ -36,7 +36,7 @@ def test_rejected_approval_does_not_write(stack):
 
 
 def test_expired_approval_does_not_write(tmp_path):
-    service = open_service(tmp_path, clock=Clock(datetime(2026, 10, 19, 12, 0, tzinfo=timezone.utc)), ttl_seconds=60)
+    service = open_service(tmp_path, clock=Clock(datetime(2026, 10, 19, 12, 0, tzinfo=UTC)), ttl_seconds=60)
     try:
         operator = authenticate("Bearer dev-operator-a")
         approver = authenticate("Bearer dev-approver-a")
@@ -53,7 +53,7 @@ def test_expired_approval_does_not_write(tmp_path):
 
 
 def test_pending_resume_does_not_execute_and_expired_resume_stops(tmp_path):
-    service = open_service(tmp_path, clock=Clock(datetime(2026, 10, 19, 12, 0, tzinfo=timezone.utc)), ttl_seconds=60)
+    service = open_service(tmp_path, clock=Clock(datetime(2026, 10, 19, 12, 0, tzinfo=UTC)), ttl_seconds=60)
     try:
         operator = authenticate("Bearer dev-operator-a")
         started = service.start(operator, subject_id="SYN-USER-ALEX", goal=ALEX_GOAL, idempotency_key="pause-1")
@@ -88,7 +88,7 @@ def test_self_approval_is_rejected(stack):
 
 
 def test_crash_then_resume_writes_once(tmp_path):
-    moment = datetime(2026, 10, 19, 12, 0, tzinfo=timezone.utc)
+    moment = datetime(2026, 10, 19, 12, 0, tzinfo=UTC)
     operator = authenticate("Bearer dev-operator-a")
     approver = authenticate("Bearer dev-approver-a")
     service = open_service(tmp_path, clock=Clock(moment))

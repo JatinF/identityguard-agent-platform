@@ -10,16 +10,17 @@ from pathlib import Path
 
 from fastapi import FastAPI, Header, Request
 from fastapi.responses import Response
+from prometheus_client import CONTENT_TYPE_LATEST
 
 from identityguard import __version__
-from identityguard.api.agents import principal_or_401, router as agents_router
+from identityguard.api.agents import principal_or_401
+from identityguard.api.agents import router as agents_router
 from identityguard.api.approvals import router as approvals_router
 from identityguard.api.identities import router as identities_router
 from identityguard.evaluations.runner import build_report
 from identityguard.harness.recovery import open_service
 from identityguard.telemetry.metrics import build_metrics, render_metrics
 from identityguard.telemetry.tracing import build_tracer
-from prometheus_client import CONTENT_TYPE_LATEST
 
 
 def create_app(service=None) -> FastAPI:

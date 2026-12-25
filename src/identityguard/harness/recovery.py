@@ -10,7 +10,7 @@ from __future__ import annotations
 import os
 import re
 import sqlite3
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from langgraph.types import Command
@@ -38,9 +38,9 @@ class Clock:
 
     def __init__(self, moment: datetime | None = None):
         if moment is None:
-            moment = datetime.now(timezone.utc).replace(microsecond=0)
+            moment = datetime.now(UTC).replace(microsecond=0)
         if moment.tzinfo is None:
-            moment = moment.replace(tzinfo=timezone.utc)
+            moment = moment.replace(tzinfo=UTC)
         self.moment = moment
 
     def now(self) -> datetime:

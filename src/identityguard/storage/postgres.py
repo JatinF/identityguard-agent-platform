@@ -9,8 +9,6 @@ is set.
 
 from __future__ import annotations
 
-import json
-
 from identityguard.identity.mock_provider import load_fixtures
 from identityguard.storage.pgvector import PGVECTOR_POLICY, PGVECTOR_SCHEMA, embed_text
 

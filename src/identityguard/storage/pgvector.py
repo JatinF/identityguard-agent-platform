@@ -19,7 +19,7 @@ def embed_text(text: str) -> list[float]:
 
 
 def cosine(left: list[float], right: list[float]) -> float:
-    return sum(a * b for a, b in zip(left, right))
+    return sum(a * b for a, b in zip(left, right, strict=True))
 
 
 PGVECTOR_SCHEMA = """
